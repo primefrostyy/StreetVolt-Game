@@ -341,6 +341,13 @@
     width: 75px !important;
   }
 }
+
+/* Hide wheelie HUD on mobile */
+@media (max-width: 650px) {
+  .wheelie-hud {
+    display: none !important;
+  }
+}
 </style>
 <script>
 if ("serviceWorker" in navigator) {
