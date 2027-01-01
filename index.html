@@ -296,7 +296,52 @@
     .map-time-chip.selected{background:linear-gradient(135deg,#22b8e6,#8b5cf6);color:#fff;border-color:transparent}
     .map-time-chip[data-time="sunset"]{border-color:rgba(247,178,103,.65)}
 
-  </style>
+  
+/* StreetVolt iPhone wheelie HUD fix */
+@media (max-width: 650px) {
+  .wheelie-hud {
+    width: max-content !important;
+    min-width: 0 !important;
+    max-width: calc(100vw - 24px) !important;
+    left: 50% !important;
+    bottom: calc(82px + env(safe-area-inset-bottom)) !important;
+    padding: 5px 9px !important;
+    border-radius: 10px !important;
+    transform: translate(-50%, 12px) !important;
+  }
+
+  .wheelie-hud.active {
+    transform: translate(-50%, 0) !important;
+  }
+
+  .wheelie-caption {
+    font-size: 7px !important;
+  }
+
+  .wheelie-distance {
+    font-size: 17px !important;
+    margin: 2px 0 !important;
+  }
+
+  .wheelie-cash,
+  .wheelie-trick {
+    font-size: 7px !important;
+    margin-top: 2px !important;
+  }
+
+  .balance-track {
+    width: 95px !important;
+  }
+
+  .fender-row {
+    margin-top: 3px !important;
+  }
+
+  .fender-track {
+    width: 75px !important;
+  }
+}
+</style>
 <script>
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {

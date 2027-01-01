@@ -1,4 +1,4 @@
-﻿const CACHE_NAME = "streetvolt-v1";
+const CACHE_NAME = "streetvolt-v2";
 
 self.addEventListener("install", event => {
   event.waitUntil(
